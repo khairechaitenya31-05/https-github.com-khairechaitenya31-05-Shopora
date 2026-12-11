@@ -1,0 +1,7 @@
+{
+  "name": "shopora",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": { "dev": "concurrently -n api,web -c blue,green \"npm run dev --prefix server\" \"npm run dev --prefix client\"", "build": "npm run build --prefix client && npm run build --prefix server", "start": "npm run start --prefix server", "migrate": "npm run migrate --prefix server", "admin:setup": "npm run admin:setup --prefix server" },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}
